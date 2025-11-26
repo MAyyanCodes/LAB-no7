@@ -1,0 +1,29 @@
+#include<iostream>
+using namespace std;
+int main() {
+int noofbooks,noofdays,fine = 5,totalfine = 0;
+    const int maxfine = 1000;
+    cout<<"Enter the  no of books: ";
+    cin>>noofbooks;
+    for (int i=1; i<=noofbooks;i++) {
+        cout<<"Book #"<<i<<": "<<endl;
+        cout<<"Enter the number of days of book: "<<i<<endl;
+        cin>>noofdays;
+        fine = 5;
+        for (int j=1; j<=noofdays;j++) {
+            if (fine>maxfine) {
+                fine = maxfine;
+            }
+            cout<<"fine:"<<fine<<endl;
+            if (j< noofdays) {
+                fine = fine *2;
+            }
+
+
+        }
+        totalfine = totalfine + fine;
+        cout<<"Total fine:"<<totalfine<<endl;
+
+    }
+    return 0;
+}
